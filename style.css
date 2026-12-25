@@ -55,6 +55,6 @@ body {
 }
 @media (min-width: 700px) {
   body {
-    max-width: 650 px;
+    max-width: 700 px;
   }
 }
