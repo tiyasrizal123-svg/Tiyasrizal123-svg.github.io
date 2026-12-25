@@ -55,6 +55,6 @@ body {
 }
 @media (min-width: 700px) {
   body {
-    max-width: 700 px;
+    background: lightblue;
   }
 }
