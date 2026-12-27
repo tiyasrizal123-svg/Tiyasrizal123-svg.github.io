@@ -65,11 +65,12 @@
         let selesai = 21;
         if (hari === 0 || hari === 6) {
             mulai = 10;
-            selesai = 22;
+            selesai = 21;
         }
             let pesan = "Kami tutup!";
             if (jam >= mulai && jam < selesai) pesan = "Kami buka!";
         document.getElementById("jam-buka").textContent = pesan;
+            if (pesan === "kami tutup!") document.getElementById("jam-buka").classList.add("tutup");
         }
     </script>
 </body>
