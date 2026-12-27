@@ -2,9 +2,9 @@ body{
   text-align: center;
   background-color: #fdf6ec;
   font-family: sans-serif;
-  max-width: 500 px;
+  max-width: 500px;
   margin: 0 auto;
-  padding: 16 px;
+  padding: 16px;
 }
 h1 {color: #6f4e37;}
 h2 {color: #a0673f;}
@@ -19,18 +19,17 @@ h2 {color: #a0673f;}
   }
 a{
   display: inline-block;
-  background: #03fff2;
-  color: #000;
+  background: #6f4e37;
+  color: #fff;
   padding: 12px 24px;
   border-radius: 8px;
   text-decoration: none;
   font-weight: bold;
 }
-a:hover {background: saddlebrown; }
+a:hover {background: #a0673f; }
 img{
   max-width: 100%;
   height: auto;
-  border-radius: 50%;
 }
 @media (min-width: 550px) {
   body {
