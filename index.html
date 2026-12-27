@@ -31,7 +31,8 @@
 <div class="baris">
     <div>
         <h2>Menu Favorit</h2>
-        <ol>
+        <button id="tombol-menu">Sembunyikan Menu</button>
+        <ol id="daftar-menu">
             <li>Es Kopi Susu - Rp15.000</li>
             <li>Teh Tarik - Rp10.000</li>
             <li>Kopi Filter - Rp20.000</li>
@@ -60,6 +61,16 @@
         else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
         else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
         document.getElementById("sapaan").textContent = pesan;
+    </script>
+    <script>
+        {
+            const tombol = document.getElementById("tombol-menu");
+            const menu = document.getElementById("daftar-menu");
+            tombol.addEventListener("click", function () {
+                menu.hidden = !menu.hidden;
+                tombol.textContent = menu.hidden ? "Tampilkan Menu" : "Sembunyikan Menu";
+            });
+        }
     </script>
 </body>
 </html>
