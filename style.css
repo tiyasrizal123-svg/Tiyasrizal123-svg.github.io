@@ -45,9 +45,9 @@ img{
 }
 .foto {
   display: block;
-  width: 50%;
-  max-width: 500px;
-  height: auto;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
   margin: 16px auto;
   border-radius: 50%;
 }
