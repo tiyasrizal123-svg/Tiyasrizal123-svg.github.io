@@ -63,7 +63,11 @@ img{
   font-style: italic;
   color: #6f4e37;
 }
-#jam-buka {
+#jam-buka
+#jam-buka.tutup {
+  background: #c62828;
+}
+{
   display: inline-block;
   background: #2e7d32;
   color: #fff;
@@ -71,6 +75,4 @@ img{
   border-radius: 20px;
   font-weight: bold;
 }
-#jam-buka.tutup {
-  background: #c62828;
-}
+
