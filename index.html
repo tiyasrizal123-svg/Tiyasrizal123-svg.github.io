@@ -38,12 +38,12 @@
 <p><a href="https://wa.me/6281xxxxxxxxx" target="_blank">Pesan via WhatsApp</a></p>
     <p id="sapaan"></p>
     <script>
-        const jam = new date().getHours();
+        const jam = new Date().getHours();
         let pesan = "Selamat malam!";
         if (jam >= 4 && jam < 11) pesan = "Selamat pagi!";
         else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
         else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
-        document.getElementById("sapaan").textcontent = pesan;
+        document.getElementById("sapaan").textContent = pesan;
     </script>
 </body>
 </html>
