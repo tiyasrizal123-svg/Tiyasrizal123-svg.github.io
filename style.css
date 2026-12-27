@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
 body{
   text-align: center;
   background-color: #fdf6ec;
@@ -57,8 +58,9 @@ img{
   border: 0;
 }
 #sapaan {
+  font-family: 'Playfair Display' , serif;
   font-size: 1.4em;
-  font-style: vogue italic;
+  font-style: italic;
   color: #6f4e37;
 }
 #jam-buka {
