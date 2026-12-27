@@ -12,6 +12,13 @@
     <img src="kopi.jpg" alt="Secangkir kopi di Kedai Kopi Senja" class="foto">
     <h2>Tentang Kami</h2>
     <p>Kedai kopi kecil di sudut kota</p>
+    <p id="jam-buka"></p>
+    <script>
+        const jam = new Date().getHours();
+        let pesan = "We are closed!";
+        if (jam >= 8 && jam < 22) pesan = "We are open!";
+        document.getElementById("jam-buka").textContent = pesan;
+    </script>
 <div class="baris">
     <div>
         <h2>Menu Favorit</h2>
