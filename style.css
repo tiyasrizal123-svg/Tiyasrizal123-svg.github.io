@@ -56,3 +56,16 @@ img{
   height: 300px;
   border: 0;
 }
+#sapaan {
+  font-size: 1.4em;
+  font-style: vogue;
+  color: #6f4e37;
+}
+#jam-buka {
+  display: inline-block;
+  background: #2e7d32;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
