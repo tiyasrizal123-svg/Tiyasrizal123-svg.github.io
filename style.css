@@ -71,3 +71,6 @@ img{
   border-radius: 20px;
   font-weight: bold;
 }
+#jam-buka.tutup {
+  background: #c62828;
+}
