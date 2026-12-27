@@ -14,10 +14,19 @@
     <p>Kedai kopi kecil di sudut kota</p>
     <p id="jam-buka"></p>
     <script>
+        {
+        const hari = new Date().getDays();
         const jam = new Date().getHours();
-        let pesan = "We are closed!";
-        if (jam >= 8 && jam < 22) pesan = "We are open!";
+        let mulai = 8;
+        let selesai = 21;
+        if (hari === 0 || hari === 6) {
+            mulai = 10;
+            selesai = 22;
+        }
+            let pesan = "We are closed!";
+            if (jam >= mulai && jam < selesai) pesan = "We are open!";
         document.getElementById("jam-buka").textContent = pesan;
+        }
     </script>
 <div class="baris">
     <div>
