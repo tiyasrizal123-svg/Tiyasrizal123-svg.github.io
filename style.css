@@ -50,4 +50,5 @@ img{
   object-fit: cover;
   margin: 16px auto;
   border-radius: 50%;
+  object-position: left top;
 }
