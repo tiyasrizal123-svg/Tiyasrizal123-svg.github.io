@@ -12,7 +12,7 @@
     <img src="kopi.jpg" alt="Secangkir kopi di Kedai Kopi Senja" class="foto">
     <h2>Tentang Kami</h2>
     <p>Kedai kopi kecil di sudut kota</p>
-    <p id="jam-buka"></p>
+    <p id="jam-buka">
     <script>
         {
         const hari = new Date().getDay();
@@ -56,14 +56,6 @@
 <p><a href="https://wa.me/6281xxxxxxxxx" target="_blank">Pesan via WhatsApp</a></p>
     <p id="sapaan"></p>
     <script>
-        const jam = new Date().getHours();
-        let pesan = "Selamat malam!";
-        if (jam >= 4 && jam < 11) pesan = "Selamat pagi!";
-        else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
-        else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
-        document.getElementById("sapaan").textContent = pesan;
-    </script>
-    <script>
         {
             const tombol = document.getElementById("tombol-menu");
             const menu = document.getElementById("daftar-menu");
@@ -72,6 +64,14 @@
                 tombol.textContent = menu.hidden ? "Tampilkan Menu" : "Sembunyikan Menu";
             });
         }
+    </script>
+    <script>
+        const jam = new Date().getHours();
+        let pesan = "Selamat malam!";
+        if (jam >= 4 && jam < 11) pesan = "Selamat pagi!";
+        else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
+        else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
+        document.getElementById("sapaan").textContent = pesan;
     </script>
 </body>
 </html>
