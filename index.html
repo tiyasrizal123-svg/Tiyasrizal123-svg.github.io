@@ -12,21 +12,13 @@
     <img src="kopi.jpg" alt="Secangkir kopi di Kedai Kopi Senja" class="foto">
     <h2>Tentang Kami</h2>
     <p>Kedai kopi kecil di sudut kota</p>
-    <p id="jam-buka">
     <script>
-        {
-        const hari = new Date().getDay();
         const jam = new Date().getHours();
-        let mulai = 8;
-        let selesai = 21;
-        if (hari === 0 || hari === 6) {
-            mulai = 10;
-            selesai = 22;
-        }
-            let pesan = "Kami tutup!";
-            if (jam >= mulai && jam < selesai) pesan = "Kami buka!";
-        document.getElementById("jam-buka").textContent = pesan;
-        }
+        let pesan = "Selamat malam!";
+        if (jam >= 4 && jam < 11) pesan = "Selamat pagi!";
+        else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
+        else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
+        document.getElementById("sapaan").textContent = pesan;
     </script>
 <div class="baris">
     <div>
@@ -66,12 +58,19 @@
         }
     </script>
     <script>
+        {
+        const hari = new Date().getDay();
         const jam = new Date().getHours();
-        let pesan = "Selamat malam!";
-        if (jam >= 4 && jam < 11) pesan = "Selamat pagi!";
-        else if (jam >= 11 && jam < 15) pesan = "Selamat siang!";
-        else if (jam >= 15 && jam < 18) pesan = "Selamat sore!";
-        document.getElementById("sapaan").textContent = pesan;
+        let mulai = 8;
+        let selesai = 21;
+        if (hari === 0 || hari === 6) {
+            mulai = 10;
+            selesai = 22;
+        }
+            let pesan = "Kami tutup!";
+            if (jam >= mulai && jam < selesai) pesan = "Kami buka!";
+        document.getElementById("jam-buka").textContent = pesan;
+        }
     </script>
 </body>
 </html>
