@@ -43,3 +43,11 @@ img{
     gap: 24px;
   }
 }
+.foto {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 12px;
+}
