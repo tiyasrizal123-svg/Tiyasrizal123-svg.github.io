@@ -87,6 +87,13 @@
                     const nama = document.getElementById("nama").value;
                     const pilihan = document.getElementById("pilihan").value;
                     const jumlah = document.getElementById("jumlah").value;
+                    if (nama.trim() === "") {
+                        alert("Isi nama dulu, ya!");
+                        return;
+                    }
+                    if (jumlah.trim(1)) {
+                        alert("Pesan harus lebih dari 1, ya!");
+                        return;
 
                     const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + ".";
                     const link = "https://wa.me/6281xxxxxxxxx?text=" + encodeURIComponent(pesan);
