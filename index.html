@@ -91,9 +91,10 @@
                         alert("Isi nama dulu, ya!");
                         return;
                     }
-                    if (jumlah.trim(1)) {
-                        alert("Pesan harus lebih dari 1, ya!");
+                    if (Number(jumlah)<1) {
+                        alert("Jumlah pesanan minimal 1, ya!");
                         return;
+                    }
 
                     const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + ".";
                     const link = "https://wa.me/6281xxxxxxxxx?text=" + encodeURIComponent(pesan);
