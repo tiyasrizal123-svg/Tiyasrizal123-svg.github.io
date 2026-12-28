@@ -82,5 +82,17 @@
             if (pesan === "Kami tutup!") document.getElementById("jam-buka").classList.add("tutup");
         }
     </script>
+            <script>
+                document.getElementById("tombolPesan").addEventListener("click", function () {
+                    const nama = document.getElementById("nama").value;
+                    const pilihan = document.getElementById("pilihan").value;
+                    const jumlah = document.getElementById("jumlah").value;
+
+                    const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + ".";
+                    const link = "https://wa.me/6281331978875?text=" + encodeURIComponent(pesan);
+
+                    window.open(link, "_blank");
+                });
+            </script>
 </body>
 </html>
