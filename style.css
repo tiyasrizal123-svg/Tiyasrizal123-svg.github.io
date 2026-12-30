@@ -74,7 +74,7 @@ img{
 #jam-buka.tutup {
   background: #c62828;
 }
-#nama, #pilihan, #jumlah, #tombolpesan {
+#nama, #pilihan, #jumlah, #tombolPesan {
   display: block;
   width: 100%;
   max-width: 320px;
@@ -85,9 +85,9 @@ img{
   border-radius: 8px;
 }
 #nama, #pilihan, #jumlah {
-  border: 1px solid #a1887f;
+  border: 1px solid #ffa114;
 }
-#tombolpesan {
+#tombolPesan {
   background-color: #25d366;
   color: #1b1b1b;
   border: none;
