@@ -115,8 +115,8 @@
                 localStorage.setItem("pilihanPelanggan", changePilihan.value);
             });
             const inputJumlah = document.getElementById("jumlah");
-            inputjumlah.value = localStorage.getItem("jumlahPesanan") || "1";
-            inputjumlah.addEventListener("input", function () {
+            inputJumlah.value = localStorage.getItem("jumlahPesanan") || "1";
+            inputJumlah.addEventListener("input", function () {
                 localStorage.setItem("jumlahPesanan", inputJumlah.value);
             });
         }
