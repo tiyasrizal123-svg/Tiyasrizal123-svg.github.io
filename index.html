@@ -109,6 +109,16 @@
             inputNama.addEventListener("input", function () {
                 localStorage.setItem("namaPelanggan", inputNama.value);
             });
+            const changePilihan = document.getElementById("pilihan");
+            changePilihan.value = localStorage.getItem("pilihanPelanggan") || "";
+            changePilihan.addEventListener("change", function () {
+                localStorage.setItem("pilihanPelanggan", changePilihan.value);
+            });
+            const inputJumlah = document.getElementById("jumlah");
+            inputJumlah.value = localStorage.getItem("jumlahPesanan") || "";
+            inputJumlah.addEventListener("input", function () {
+                localStorage.setItem("JumlahPesanan", inputJumlah.value);
+            });
         }
     </script>
 </body>
