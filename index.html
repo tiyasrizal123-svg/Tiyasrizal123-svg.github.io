@@ -82,6 +82,7 @@
             if (pesan === "Kami tutup!") document.getElementById("jam-buka").classList.add("tutup");
         }
     </script>
+    <p id="total"></p>
             <script>
                 document.getElementById("tombolPesan").addEventListener("click", function () {
                     const nama = document.getElementById("nama").value;
@@ -119,6 +120,25 @@
             inputJumlah.addEventListener("input", function () {
                 localStorage.setItem("jumlahPesanan", inputJumlah.value);
             });
+        }
+    </script>
+    <script>
+        {
+        const harga = {
+            "Es Kopi Susu": 15000,
+            "Teh Tarik": 10000,
+            "Kopi Filter": 20000
+        };
+            const pilihan = document.getElementById("pilihan");
+            const jumlah = document.getElementById("jumlah");
+
+            function hitungTotal() {
+                const total = harga[pilihan.value] * Number(jumlah.value);
+                document.getElementById("total").textContent = "Total: Rp" + total.toLocaleString("id-ID");
+            }
+            pilihan.addEventListener("change", hitungTotal);
+            jumlah.addEventListener("input", hitungTotal);
+            hitungTotal();
         }
     </script>
 </body>
