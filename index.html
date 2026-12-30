@@ -96,8 +96,8 @@
                         alert("Jumlah pesanan minimal 1, ya!");
                         return;
                     }
-
-                    const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + ".";
+                    const teksTotal = document.getElementById("total").textContent;
+                    const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + "." + tekstTotal;
                     const link = "https://wa.me/6281331978875?text=" + encodeURIComponent(pesan);
 
                     window.open(link, "_blank");
@@ -135,7 +135,6 @@
             function hitungTotal() {
                 const total = harga[pilihan.value] * Number(jumlah.value);
                 document.getElementById("total").textContent = "Total: Rp" + total.toLocaleString("id-ID");
-                const teksTotal = document.getElementById("total").textContent;
             }
             pilihan.addEventListener("change", hitungTotal);
             jumlah.addEventListener("input", hitungTotal);
