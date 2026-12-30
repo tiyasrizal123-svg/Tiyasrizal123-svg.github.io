@@ -135,6 +135,7 @@
             function hitungTotal() {
                 const total = harga[pilihan.value] * Number(jumlah.value);
                 document.getElementById("total").textContent = "Total: Rp" + total.toLocaleString("id-ID");
+                const teksTotal = document.getElementById("total").textContent;
             }
             pilihan.addEventListener("change", hitungTotal);
             jumlah.addEventListener("input", hitungTotal);
