@@ -151,7 +151,7 @@
             const daftar = document.getElementById("daftar-keranjang");
 
             function tampilkan() {
-                daftar.inner.HtmL = "";
+                daftar.innerHTML = "";
                 for (const item of keranjang) {
                     const li = document.createElement("li");
                     li.textContent = item.jumlah + " " + item.menu;
