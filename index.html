@@ -86,28 +86,6 @@
             if (pesan === "Kami tutup!") document.getElementById("jam-buka").classList.add("tutup");
         }
     </script>
-            <script>
-                document.getElementById("tombolPesan").addEventListener("click", function () {
-                    const nama = document.getElementById("nama").value;
-                    const pilihan = document.getElementById("pilihan").value;
-                    const jumlah = document.getElementById("jumlah").value;
-                    if (nama.trim() === "") {
-                        alert("Isi nama dulu, ya!");
-                        return;
-                    }
-                    if (Number(jumlah)<1) {
-                        alert("Jumlah pesanan minimal 1, ya!");
-                        return;
-                    }
-                    {
-                    const teksTotal = document.getElementById("total").textContent;
-                    const pesan = "Halo, saya " + nama + ". Mau pesan " + jumlah + " " + pilihan + ". " + teksTotal;
-                    const link = "https://wa.me/6281331978875?text=" + encodeURIComponent(pesan);
-
-                    window.open(link, "_blank");
-                    }
-                });
-            </script>
     <script>
         {
             const inputNama = document.getElementById("nama");
@@ -163,7 +141,26 @@
                 }
                 document.getElementById("total-keranjang").textContent = "Total keranjang: Rp" + total.toLocaleString("id-ID");
             }
-            document.getElementById("tombolTambah").addEventListener("click", function () {
+            document.getElementById("tombolTambah").addEventListener("click", function () document.getElementById("tombolPesan").addEventListener("click", function () {
+    const nama = document.getElementById("nama").value;
+    if (nama.trim() === "") {
+        alert("Isi nama dulu, ya!");
+        return;
+    }
+    if (keranjang.length === 0) {
+        alert("Keranjang masih kosong, ya!");
+        return;
+    }
+
+    let pesan = "Halo, saya " + nama + ". Mau pesan:\n";
+    for (const item of keranjang) {
+        pesan = pesan + "- " + item.jumlah + " " + item.menu + "\n";
+    }
+    pesan = pesan + document.getElementById("total-keranjang").textContent;
+
+    const link = "https://wa.me/6281xxxxxxxxx?text=" + encodeURIComponent(pesan);
+    window.open(link, "_blank");
+}); {
                 const menu = document.getElementById("pilihan").value;
                 const jumlah = Number(document.getElementById("jumlah").value);
                 if (jumlah < 1) {
