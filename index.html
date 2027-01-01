@@ -41,6 +41,8 @@
             </select>
                    <input type="number" id="jumlah" value="1" min="1">
                    <p id="total"></p>
+        <button id="tombolTambah">Tambah ke Keranjang</button>
+        <ul id="daftar-keranjang"></ul>
                    <button id="tombolPesan">Pesan via WA</button>
         <h2>Jam Buka</h2>
         <p id="jam-buka"></p>
@@ -141,6 +143,31 @@
             pilihan.addEventListener("change", hitungTotal);
             jumlah.addEventListener("input", hitungTotal);
             hitungTotal();
+        }
+    </script>
+    <script>
+        {
+            const keranjang = [];
+            const daftar = document.getElementById("daftar-keranjang");
+
+            function tampilkan() {
+                daftar.inner.HtmL = "";
+                for (const item of keranjang) {
+                    const li = document.createElement("li");
+                    li.textContent = item.jumlah + " " + item.menu;
+                    daftar.appendChild(li);
+                }
+            }
+            document.getElementById("tombolTambah").addEventListener("click", function () {
+                const menu = document.getElementById("pilihan").value;
+                const jumlah = Number(document.getElementById("jumlah").value);
+                if (jumlah < 1) {
+                    alert("Jumlah minimal 1, ya!");
+                    return;
+                }
+                keranjang.push({ menu: menu, jumlah: jumlah });
+                tampilkan();
+            });
         }
     </script>
 </body>
