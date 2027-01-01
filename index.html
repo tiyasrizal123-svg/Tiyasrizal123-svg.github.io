@@ -128,15 +128,16 @@
         }
     </script>
     <script>
-        {
-            const pilihan = document.getElementById("pilihan");
-            const jumlah = document.getElementById("jumlah");
-
-            function hitungTotal() const harga = {
+      const harga = {
             "Es Kopi Susu": 15000,
             "Teh Tarik": 10000,
             "Kopi Filter": 20000
         };
+        {
+            const pilihan = document.getElementById("pilihan");
+            const jumlah = document.getElementById("jumlah");
+
+            function hitungTotal() 
             {
                 const total = harga[pilihan.value] * Number(jumlah.value);
                 document.getElementById("total").textContent = "Total: Rp" + total.toLocaleString("id-ID");
@@ -158,9 +159,9 @@
                     const li = document.createElement("li");
                     li.textContent = item.jumlah + " " + item.menu;
                     daftar.appendChild(li);
-                    total = total + harga[item.menu] + harga[pilihan.value] * Number(jumlah.value);
+                    total = total + harga[item.menu] * item.jumlah;
                 }
-                document.getElementById("total-keranjang").textContent = "Total keranjang: Rp" + total.tolocaleString("id-ID");
+                document.getElementById("total-keranjang").textContent = "Total keranjang: Rp" + total.toLocaleString("id-ID");
             }
             document.getElementById("tombolTambah").addEventListener("click", function () {
                 const menu = document.getElementById("pilihan").value;
