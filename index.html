@@ -141,7 +141,17 @@
                 }
                 document.getElementById("total-keranjang").textContent = "Total keranjang: Rp" + total.toLocaleString("id-ID");
             }
-            document.getElementById("tombolTambah").addEventListener("click", function () document.getElementById("tombolPesan").addEventListener("click", function () {
+            document.getElementById("tombolTambah").addEventListener("click", function () {
+                const menu = document.getElementById("pilihan").value;
+                const jumlah = Number(document.getElementById("jumlah").value);
+                if (jumlah < 1) {
+                    alert("Jumlah minimal 1, ya!");
+                    return;
+                }
+                keranjang.push({ menu: menu, jumlah: jumlah });
+                tampilkan();
+            });
+            document.getElementById("tombolPesan").addEventListener("click", function () {
     const nama = document.getElementById("nama").value;
     if (nama.trim() === "") {
         alert("Isi nama dulu, ya!");
@@ -160,16 +170,7 @@
 
     const link = "https://wa.me/6281xxxxxxxxx?text=" + encodeURIComponent(pesan);
     window.open(link, "_blank");
-}); {
-                const menu = document.getElementById("pilihan").value;
-                const jumlah = Number(document.getElementById("jumlah").value);
-                if (jumlah < 1) {
-                    alert("Jumlah minimal 1, ya!");
-                    return;
-                }
-                keranjang.push({ menu: menu, jumlah: jumlah });
-                tampilkan();
-            });
+});
         }
     </script>
 </body>
